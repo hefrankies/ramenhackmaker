@@ -1,0 +1,89 @@
+:root{
+    --bg: #fcf8e8;
+    --card: #ffffff;
+    --muted: #6b7280;
+    --accent: #e53935; /* ramen red */
+    --accent-dark: #c62828;
+    --soft-orange: #fff3e0;
+    --radius: 10px;
+}
+
+*{box-sizing:border-box}
+
+body{
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background-color:var(--bg);
+    color:#111827;
+    margin:0;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+    max-width:900px;
+    margin:28px auto;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+.site-header{
+    background:linear-gradient(180deg, rgba(255,255,255,0.6), transparent);
+    padding:18px 0 6px;
+}
+
+.site-title{
+    margin:0;
+    font-weight:700;
+    font-size:1.5rem;
+}
+.site-subtitle{
+    margin:6px 0 0;
+    color:var(--muted);
+    font-size:0.95rem;
+}
+
+.card{
+    background:var(--card);
+    padding:20px;
+    border-radius:var(--radius);
+    box-shadow:0 6px 20px rgba(15,23,42,0.06);
+    margin-bottom:18px;
+}
+
+.lede{color:var(--muted);margin-top:6px;margin-bottom:14px}
+
+.form-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.form-row label{min-width:150px}
+select#base-ramyun{
+    flex:1 1 280px;
+    padding:10px 12px;
+    border-radius:8px;
+    border:1px solid #e6e6e6;
+    background:white;
+}
+
+button#generate-btn{
+    background:var(--accent);
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:background 160ms ease, transform 80ms ease;
+}
+button#generate-btn:hover{background:var(--accent-dark)}
+button#generate-btn:active{transform:translateY(1px)}
+
+.recipe-display{margin-top:8px;text-align:left;padding:16px;border-radius:8px;background:var(--soft-orange);border:1px solid #ffdebc}
+.recipe-display p{margin:.4rem 0}
+.recipe-display ul{padding-left:1rem}
+.recipe-display li{margin:6px 0}
+.placeholder{color:var(--muted)}
+
+.site-footer{padding:12px 0;color:var(--muted);font-size:.9rem;text-align:center}
+
+@media (max-width:520px){
+    .form-row{flex-direction:column;align-items:stretch}
+    .form-row label{min-width:0}
+}

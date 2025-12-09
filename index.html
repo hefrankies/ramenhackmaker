@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ramyun Hack Generator — clever ingredient combos to upgrade instant ramen">
+    <title>Ramyun Hack Generator</title>
+    <link rel="icon" href="favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="site">
+        <header class="site-header">
+            <div class="container">
+                <h1 class="site-title">🍜 Ramyun Hack Generator</h1>
+                <p class="site-subtitle">Quick, delicious upgrades for your instant noodles</p>
+            </div>
+        </header>
+
+        <main class="container" role="main">
+            <section class="card" aria-labelledby="choose-heading">
+                <h2 id="choose-heading">Create Your Custom Hack</h2>
+                <p class="lede">Pick a base, then generate a balanced set of protein, richness, and fresh elements.</p>
+
+                <div class="form-row">
+                    <label for="base-ramyun">Select Your Base Ramyun</label>
+                    <select id="base-ramyun" aria-label="Base ramyun">
+                        <option value="shin">Shin Ramyun (Red)</option>
+                        <option value="jin_mild">Jin Ramyun (Mild)</option>
+                        <option value="buldak">Buldak Fire Noodles</option>
+                        <option value="neoguri">Neoguri (Seafood)</option>
+                    </select>
+                    <button id="generate-btn" type="button">Generate Hack</button>
+                </div>
+            </section>
+
+            <section class="card" aria-labelledby="result-heading">
+                <h2 id="result-heading">Your Custom Ramyun Recipe</h2>
+                <div id="recipe-display" class="recipe-display">
+                    <p class="placeholder">Select a ramyun and click "Generate Hack" to begin!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <small>Made with ❤️ — tweak ingredients to suit your taste.</small>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
